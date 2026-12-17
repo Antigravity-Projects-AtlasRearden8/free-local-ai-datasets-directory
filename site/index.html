@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Local AI Datasets Directory | Asdale Dynamics, LLC</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <p class="eyebrow">Asdale Dynamics, LLC &middot; Local-First AI Education</p>
+      <h1>Free Local AI Datasets Directory</h1>
+      <p class="subtitle">
+        Clean, legal, beginner-friendly sample datasets for testing local RAG, Ollama, Open WebUI, and AnythingLLM&mdash;without hunting sketchy links or downloading 10 GB Parquet dumps.
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls" aria-label="Dataset filters">
+      <div class="control-group search-group">
+        <label for="search-input">Search datasets</label>
+        <input type="search" id="search-input" placeholder="Search by title, topic, or license...">
+      </div>
+
+      <div class="control-group">
+        <label for="category-filter">Category</label>
+        <select id="category-filter">
+          <option value="all">All Categories</option>
+          <option value="Public-Domain Books">Public-Domain Books</option>
+          <option value="Open QA">Open QA</option>
+          <option value="Tabular CSVs">Tabular CSVs</option>
+        </select>
+      </div>
+
+      <div class="control-group">
+        <label for="format-filter">Format</label>
+        <select id="format-filter">
+          <option value="all">All Formats</option>
+          <option value="TXT">TXT</option>
+          <option value="Markdown">Markdown</option>
+          <option value="JSONL">JSONL</option>
+          <option value="CSV">CSV</option>
+        </select>
+      </div>
+
+      <div class="control-group">
+        <label for="size-filter">Size</label>
+        <select id="size-filter">
+          <option value="all">All Sizes</option>
+          <option value="tiny">Tiny (&lt; 100 KB)</option>
+          <option value="small">Small (100 KB &ndash; 1 MB)</option>
+          <option value="medium">Medium (1 MB &ndash; 10 MB)</option>
+        </select>
+      </div>
+    </section>
+
+    <div class="results-bar">
+      <span id="results-count">Loading datasets...</span>
+      <button type="button" id="reset-filters" class="btn-secondary">Reset filters</button>
+    </div>
+
+    <section id="dataset-grid" class="dataset-grid" aria-live="polite"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>
+        Curated by <strong>Asdale Dynamics, LLC</strong> &middot;
+        MIT Licensed &middot;
+        See <a href="../docs/01-getting-started-local-rag.md">Getting Started Guide</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
